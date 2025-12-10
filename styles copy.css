@@ -1,0 +1,51 @@
+body { 
+  margin: 0; 
+  overflow: hidden; 
+  font-family: 'Segoe UI', sans-serif; 
+  background-color: #bdbdbd; /* FONDO VERDE UTEZ - fallback */
+}
+
+#controls {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  width: 260px;
+}
+
+h2 { 
+  text-align: center; 
+  font-size: 18px; 
+  margin-bottom: 16px; 
+  color: #2c3e50; 
+}
+
+label { 
+  font-size: 12px; 
+  font-weight: bold; 
+  display: block; 
+  margin: 6px 0; 
+}
+
+select, input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #0B6E4F; /* BOTONES VERDE UTEZ */
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  margin-top: 12px;
+}
